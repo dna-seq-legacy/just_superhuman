@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This is a legacy repository.** It is archived and no longer maintained.
+> - For current repositories, go to [github.com/dna-seq](https://github.com/dna-seq).
+> - For the current major version of Just-DNA-Seq, use [just-dna-lite](https://github.com/dna-seq/just-dna-lite).
+
 # Just_Superhuman
 
 Just_Superhuman is an open-source genetic annotation module based on Prof. George Church's Protective and Enhancing Alleles spreadsheet ([link](https://arep.med.harvard.edu/gmc/protect.html)). The module is designed to produce genetic reports within the [Just-DNA-Seq platform](https://dna-seq.github.io/) and integrates with the OakVar genomic analysis framework.
